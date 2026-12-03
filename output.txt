@@ -162,11 +162,11 @@ Website: Ilembe Local Municipality - Status: 200
 Website: Impendle Municipality - Status: Offline
 Website: Indaka Municipality - Status: Offline
 Website: Independent Police Investigative Directorate - Status: Offline
-Website: Integrated Justice System - Status: Offline
+Website: Integrated Justice System - Status: 200
 Website: Intsikayethu Municipality - Status: 200
 Website: iParticipate Portal - Status: Offline
 Website: IYM Government Portal - Status: 200
-Website: Joe Gqabi District Municipality - Status: 200
+Website: Joe Gqabi District Municipality - Status: Offline
 Website: Joe Morolong Municipality - Status: Offline
 Website: Johannesburg (Metro Municipality) - Status: 200
 Website: Kagiso Nomolopol Municipality - Status: Offline
@@ -265,7 +265,7 @@ Website: National Information Systems - Status: Offline
 Website: National Prosecuting Authority - Status: Offline
 Website: National Transport Security Information System - Status: Offline
 Website: National Treasury of South Africa - Status: 200
-Website: Ndlambe Municipality - Status: 200
+Website: Ndlambe Municipality - Status: Offline
 Website: Ndwedwe Municipality - Status: Offline
 Website: Ndwedwe Municipality - Status: 200
 Website: Nelson Mandela Bay (Metro Municipality) - Status: 200
@@ -391,7 +391,7 @@ Website: Ugu District Municipality - Status: 200
 Website: Ukhahlamba District Municipality - Status: 200
 Website: Ulundi Local Municipality - Status: 200
 Website: Umfolozi Local Municipality - Status: Offline
-Website: Umhlabuyalingana Local Municipality - Status: 200
+Website: Umhlabuyalingana Local Municipality - Status: Offline
 Website: Umkhanyakude District Municipality - Status: 200
 Website: Umlalazi Local Municipality - Status: 200
 Website: Umngeni Local Municipality - Status: 200
@@ -402,8 +402,8 @@ Website: Umuziwabantu Local Municipality - Status: 200
 Website: Umvoti Local Municipality - Status: 200
 Website: Umzimkhulu Local Municipality - Status: 200
 Website: Umzimkhulu Local Municipality - Status: 200
-Website: Umzimvubu Local Municipality - Status: Offline
-Website: Umzinyathi District Municipality - Status: Offline
+Website: Umzimvubu Local Municipality - Status: 200
+Website: Umzinyathi District Municipality - Status: 200
 Website: Umzumbe Local Municipality - Status: Offline
 Website: University of Cape Town - Status: 200
 Website: University of Fort Hare - Status: 200
