@@ -185,10 +185,10 @@ Website: Kokstad Municipality - Status: 200
 Website: Kopanong Municipality - Status: Offline
 Website: Kouga Municipality - Status: 200
 Website: Kou-Kamma Municipality - Status: 200
-Website: KwaDukuza Municipality - Status: Offline
+Website: KwaDukuza Municipality - Status: 200
 Website: KwaZulu-Natal (Province) - Status: Offline
 Website: KwaZulu-Natal Archives - Status: Offline
-Website: KwaZulu-Natal CoGTA - Status: Offline
+Website: KwaZulu-Natal CoGTA - Status: 200
 Website: KwaZulu-Natal Community Safety - Status: Offline
 Website: KZN Department of Agriculture and Rural Development - Status: Offline
 Website: KZN Department of Education - Status: Offline
@@ -208,7 +208,7 @@ Website: KZN Provincial Treasury - Status: 200
 Website: KZN Social Security Health Fund - Status: Offline
 Website: Laingsburg Municipality - Status: 200
 Website: Land and Water Resources - Status: 200
-Website: Langeberg Municipality - Status: Offline
+Website: Langeberg Municipality - Status: 200
 Website: Lekwa Municipality - Status: 200
 Website: Letsemeng Municipality - Status: 200
 Website: Limpopo (Province) - Status: 200
@@ -230,7 +230,7 @@ Website: Matlosana Municipality - Status: 200
 Website: Matzikama Municipality - Status: Offline
 Website: Mbhashe Municipality - Status: 200
 Website: Mbizana Municipality - Status: Offline
-Website: Mbombela Municipality - Status: 200
+Website: Mbombela Municipality - Status: Offline
 Website: Metsimaholo Municipality - Status: 200
 Website: MFNET - Status: Offline
 Website: Mhlontlo Municipality - Status: 200
@@ -376,7 +376,7 @@ Website: The Presidency of South Africa - Status: 200
 Website: The Presidency of South Africa - Status: 200
 Website: Theewaterskloof Municipality - Status: 200
 Website: Thembelihle Municipality - Status: Offline
-Website: Thembisile Hani Local Municipality - Status: 200
+Website: Thembisile Hani Local Municipality - Status: Offline
 Website: Thembisile Hani Municipality - Status: 200
 Website: Tokologo Local Municipality - Status: Offline
 Website: Trans Caledon Tunnel Authority - Status: 200
@@ -387,7 +387,7 @@ Website: Tshwane University of Technology - Status: 200
 Website: Tswaing Local Municipality - Status: 200
 Website: Tswelopele Municipality - Status: 200
 Website: Ubuntu Local Municipality - Status: 200
-Website: Ugu District Municipality - Status: Offline
+Website: Ugu District Municipality - Status: 200
 Website: Ukhahlamba District Municipality - Status: 200
 Website: Ulundi Local Municipality - Status: 200
 Website: Umfolozi Local Municipality - Status: Offline
@@ -409,7 +409,7 @@ Website: University of Cape Town - Status: 200
 Website: University of Fort Hare - Status: 200
 Website: University of Johannesburg - Status: Offline
 Website: University of KwaZulu-Natal - Status: 200
-Website: University of Limpopo - Status: Offline
+Website: University of Limpopo - Status: 200
 Website: University of Mpumalanga - Status: 200
 Website: University of Pretoria - Status: Offline
 Website: University of South Africa - Status: 200
